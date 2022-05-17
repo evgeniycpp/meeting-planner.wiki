@@ -1,1 +1,4 @@
-Welcome to the meeting-planner wiki!
+## Decisions
+
+- use Conventional Commits
+
