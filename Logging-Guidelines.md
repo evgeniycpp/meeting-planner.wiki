@@ -1,3 +1,7 @@
++ https://www.dataset.com/blog/the-10-commandments-of-logging/
+
+use spdlog
+
 ### FATAL
 FATAL means that the application is about to stop a serious problem or corruption from happening. The FATAL level of logging shows that the application’s situation is catastrophic, such that an important function is not working. For example, you can use FATAL log level if the application is unable to connect to the data store.
 
