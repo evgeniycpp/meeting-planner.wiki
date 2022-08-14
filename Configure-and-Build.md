@@ -7,6 +7,15 @@ Download and extract the latest release from https://github.com/userver-framewor
 
 Follow the platforms specific instructions:
 
+### General  
+```bash
+mkdir build && cd build
+conan install .. -pr <your_conan_profile>
+cmake -DCMAKE_BUILD_TYPE=<your_build_type> -DCMAKE_TOOLCHAIN_FILE=conan_toolchain.cmake ..
+cmake -- build .
+```
+
+
 ### Ubuntu 22.04 (Jammy Jellyfish) 
 Install the build and test dependencies from ubuntu-22.04.md file, configure git:  
 ```bash 
